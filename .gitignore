@@ -1,0 +1,47 @@
+# ========================
+# File Sensitif / Rahasia
+# ========================
+.env
+.env.*
+*.env
+config.local.php
+database.php
+secrets.*
+
+# Output hash yang di-simpan ke file
+*.hash
+*.sql.output
+
+# ========================
+# PHP
+# ========================
+vendor/
+composer.lock
+
+# ========================
+# Rust (root-level jika ada)
+# ========================
+target/
+
+# ========================
+# IDE & Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# Sistem Operasi
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Log & Temporary
+# ========================
+*.log
+*.tmp
+*.bak
